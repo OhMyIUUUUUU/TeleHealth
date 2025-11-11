@@ -1,0 +1,2 @@
+export { ConsultationRoom } from './ConsultationRoom'
+
